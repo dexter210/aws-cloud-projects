@@ -9,6 +9,7 @@ Hands-on infrastructure, automation, observability, IAM, and security projects b
 | [DevOps ECS Tech Challenge](https://github.com/dexter210/devops-ecs-tech-challenge) | Cloud Engineering / DevOps | ECS Fargate, Docker, Terraform, GitHub Actions, OIDC, ALB, autoscaling |
 | [AWS EKS CI/CD & GitOps Tech Challenge](https://github.com/dexter210/tech-challenge-2) | Cloud Engineering / DevOps | EKS, Terraform, Helm, Jenkins, GitHub Actions, Argo CD, HPA, Cluster Autoscaler |
 | [AWS Terraform & Ansible Infrastructure](https://github.com/dexter210/tech-challenge-3) | Cloud Engineering / Automation | EC2, S3, VPC, IAM, Terraform, Ansible, Nginx |
+| [AWS AI Agent Security Gateway](https://github.com/dexter210/aws-ai-agent-security-gateway) | AI Security / Cloud Security | Amazon Bedrock, DynamoDB, Python authorization, CloudWatch detection, SNS alerting |
 | [Microsoft Sentinel SOC Lab](https://github.com/dexter210/MS-soc-lab) | Cloud Security / Detection Engineering | Azure VM, AMA/DCR, KQL, Microsoft Sentinel, MITRE ATT&CK, incident investigation |
 | [Active Directory Automation](https://github.com/dexter210/Active-Directory-) | Systems / IAM | PowerShell, AD DS, bulk user provisioning, OU management, safer credential handling |
 | [Phishing Awareness Simulation](https://github.com/dexter210/Phishing-Campaign) | Security Awareness | GoPhish, controlled simulation workflow, defensive security considerations |
@@ -108,6 +109,24 @@ Provisioned an Amazon EC2 web server and supporting AWS infrastructure with Terr
 
 [View the code, architecture, deployment steps, and screenshots →](https://github.com/dexter210/tech-challenge-3)
 
+### [08 — AWS AI Agent Security Gateway (SecureBank)](https://github.com/dexter210/aws-ai-agent-security-gateway)
+
+Built a **fictional banking AI assistant security lab** using Amazon Bedrock, DynamoDB, and Python to demonstrate how an AI-requested account lookup can be protected by independent customer-level authorization. Added security telemetry, investigated simulated unauthorized requests, and validated an automatic CloudWatch-to-SNS email alert.
+
+**Demonstrated:**
+- Amazon Bedrock (Nova 2 Lite) tool calling integrated with a Python authorization gateway
+- DynamoDB lookups restricted by simulated session-to-customer ownership checks
+- Cross-customer access denial and prompt-injection testing
+- **4 passing Python unit tests** covering authorized access, unauthorized access, invalid sessions, and missing customer IDs
+- **5 blocked simulated unauthorized requests** with structured CloudWatch security logs
+- CloudWatch Logs Insights investigation, metric filtering, and a threshold-based alarm
+- Verified automatic **CloudWatch alarm → Amazon SNS email notification**
+- Architecture diagram, source code, and screenshots documenting each stage of the lab
+
+**Lab scope:** Synthetic data, simulated sessions, locally executed Python, and AWS resources configured manually. No production authentication or Terraform deployment is claimed.
+
+[View the architecture, source code, security walkthrough, and screenshots →](https://github.com/dexter210/aws-ai-agent-security-gateway)
+
 ## Core technical areas
 
 ### Cloud
@@ -179,6 +198,7 @@ Provisioned an Amazon EC2 web server and supporting AWS infrastructure with Terr
 - [x] Add containerized GitOps / ECS Fargate deployment project
 - [x] Link Amazon EKS CI/CD and GitOps Tech Challenge 2
 - [x] Link AWS Terraform and Ansible Tech Challenge 3
+- [x] Link AWS AI Agent Security Gateway and security monitoring lab
 - [ ] Complete AWS three-tier Java application deployment
 - [ ] Add disaster-recovery architecture and recovery validation
 
