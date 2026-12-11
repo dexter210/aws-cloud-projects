@@ -111,7 +111,7 @@ Provisioned an Amazon EC2 web server and supporting AWS infrastructure with Terr
 
 ### [08 — AWS AI Agent Security Gateway (SecureBank)](https://github.com/dexter210/aws-ai-agent-security-gateway)
 
-Built a **fictional banking AI assistant security lab** using Amazon Bedrock, DynamoDB, and Python to demonstrate how an AI-requested account lookup can be protected by independent customer-level authorization. Added security telemetry, investigated simulated unauthorized requests, and validated an automatic CloudWatch-to-SNS email alert.
+Built a ** Banking AI assistant security lab** using Amazon Bedrock, DynamoDB, and Python to demonstrate how an AI-requested account lookup can be protected by independent customer-level authorization. Added security telemetry, investigated simulated unauthorized requests, and validated an automatic CloudWatch-to-SNS email alert.
 
 **Demonstrated:**
 - Amazon Bedrock (Nova 2 Lite) tool calling integrated with a Python authorization gateway
