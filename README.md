@@ -1,4 +1,4 @@
-# David Oso — Cloud Engineering & Cloud Security Portfolio
+# David Oso Cloud Engineering & Cloud Security Portfolio
 
 Hands-on infrastructure, automation, observability, IAM, and security projects built to demonstrate how I approach real operational problems: **design, deploy, secure, validate, monitor, troubleshoot, and clean up**.
 
