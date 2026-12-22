@@ -1,6 +1,6 @@
 # David Oso Cloud Engineering & Cloud Security Portfolio
 
-Hands-on infrastructure, automation, observability, IAM, and security projects built to demonstrate how I approach real operational problems: **design, deploy, secure, validate, monitor, troubleshoot**.
+Hands-on infrastructure, automation, observability, IAM, and security projects built to demonstrate how I approach real operational problems: *design, deploy, secure, validate, monitor, troubleshoot*.
 
 ## Browse projects by engineering discipline
 
@@ -11,7 +11,7 @@ I group my projects by **the problem they solve**, not just by which tool I used
 | Project | What I practiced |
 | --- | --- |
 | [Terraform & Ansible on AWS](https://github.com/dexter210/tech-challenge-3) | Provisioning a VPC, subnet, security groups, EC2, IAM, and S3; configuring Nginx with Ansible |
-| [AWS 3-Tier Java Application](https://github.com/dexter210/aws-3-tier-java-app) | Web / application / database architecture; **work in progress** |
+| [AWS 3-Tier Java Application](https://github.com/dexter210/aws-3-tier-java-app) | Web / application / database architecture |
 | [Legacy WordPress Migration](project-01-legacy-migration/README.md) | Migrating a web application to EC2 and validating service health |
 
 ### ⚙️ Containers, Kubernetes & CI/CD
