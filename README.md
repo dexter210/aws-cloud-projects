@@ -149,7 +149,7 @@ Built a ** Banking AI assistant security lab** using Amazon Bedrock, DynamoDB, a
 - Verified automatic **CloudWatch alarm → Amazon SNS email notification**
 - Architecture diagram, source code, and screenshots documenting each stage of the lab
 
-**Lab scope:** Synthetic data, simulated sessions, locally executed Python, and AWS resources configured manually. No production authentication or Terraform deployment is claimed.
+**Lab scope:** Synthetic data, simulated sessions, locally executed Python, and AWS resources configured manually.
 
 [View the architecture, source code, security walkthrough, and screenshots →](https://github.com/dexter210/aws-ai-agent-security-gateway)
 
@@ -225,8 +225,7 @@ Built a ** Banking AI assistant security lab** using Amazon Bedrock, DynamoDB, a
 - [x] Link Amazon EKS CI/CD and GitOps Tech Challenge 2
 - [x] Link AWS Terraform and Ansible Tech Challenge 3
 - [x] Link AWS AI Agent Security Gateway and security monitoring lab
-- [ ] Complete AWS three-tier Java application deployment
-- [ ] Add disaster-recovery architecture and recovery validation
+
 
 
 ---
