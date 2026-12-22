@@ -38,12 +38,6 @@ I group my projects by **the problem they solve**, not just by which tool I used
 | [Microsoft Sentinel SOC Lab](https://github.com/dexter210/MS-soc-lab) | Azure telemetry ingestion, KQL detections and incident investigation |
 | [Phishing Awareness Simulation](https://github.com/dexter210/Phishing-Campaign) | Authorized GoPhish awareness simulation |
  
-### Repository naming convention
-
-For new repositories, I use **lowercase kebab-case** names that start with the platform or focus and describe the outcome, such as `aws-terraform-ansible-infrastructure`, `aws-eks-cicd-deployment`, `ai-model-supply-chain-security`, and `entra-id-identity-lifecycle`.
-
-I keep existing repository URLs for now so README references, shared links, and portfolio posts do not break. I can rename the older `tech-challenge-*` repositories separately after updating references.
-
 ---
 
 ## AWS projects
