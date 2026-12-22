@@ -2,17 +2,49 @@
 
 Hands-on infrastructure, automation, observability, IAM, and security projects built to demonstrate how I approach real operational problems: **design, deploy, secure, validate, monitor, troubleshoot, and clean up**.
 
-## Featured projects
+## Browse projects by engineering discipline
 
-| Project | Focus | Highlights |
-| --- | --- | --- |
-| [DevOps ECS Tech Challenge](https://github.com/dexter210/devops-ecs-tech-challenge) | Cloud Engineering / DevOps | ECS Fargate, Docker, Terraform, GitHub Actions, OIDC, ALB, autoscaling |
-| [AWS EKS CI/CD & GitOps Tech Challenge](https://github.com/dexter210/tech-challenge-2) | Cloud Engineering / DevOps | EKS, Terraform, Helm, Jenkins, GitHub Actions, Argo CD, HPA, Cluster Autoscaler |
-| [AWS Terraform & Ansible Infrastructure](https://github.com/dexter210/tech-challenge-3) | Cloud Engineering / Automation | EC2, S3, VPC, IAM, Terraform, Ansible, Nginx |
-| [AWS AI Agent Security Gateway](https://github.com/dexter210/aws-ai-agent-security-gateway) | AI Security / Cloud Security | Amazon Bedrock, DynamoDB, Python authorization, CloudWatch detection, SNS alerting |
-| [Microsoft Sentinel SOC Lab](https://github.com/dexter210/MS-soc-lab) | Cloud Security / Detection Engineering | Azure VM, AMA/DCR, KQL, Microsoft Sentinel, MITRE ATT&CK, incident investigation |
-| [Active Directory Automation](https://github.com/dexter210/Active-Directory-) | Systems / IAM | PowerShell, AD DS, bulk user provisioning, OU management, safer credential handling |
-| [Phishing Awareness Simulation](https://github.com/dexter210/Phishing-Campaign) | Security Awareness | GoPhish, controlled simulation workflow, defensive security considerations |
+I group my projects by **the problem they solve**, not just by which tool I used. Each project has its own repository and README with setup notes, screenshots, and testing evidence when available.
+
+### ☁️ AWS infrastructure, networking & automation
+
+| Project | What I practiced |
+| --- | --- |
+| [Terraform & Ansible on AWS](https://github.com/dexter210/tech-challenge-3) | Provisioning a VPC, subnet, security groups, EC2, IAM, and S3; configuring Nginx with Ansible |
+| [AWS 3-Tier Java Application](https://github.com/dexter210/aws-3-tier-java-app) | Web / application / database architecture; **work in progress** |
+| [Legacy WordPress Migration](project-01-legacy-migration/README.md) | Migrating a web application to EC2 and validating service health |
+
+### ⚙️ Containers, Kubernetes & CI/CD
+
+| Project | What I practiced |
+| --- | --- |
+| [ECS Fargate CI/CD](https://github.com/dexter210/devops-ecs-tech-challenge) | Docker, Terraform, Application Load Balancer, autoscaling, GitHub Actions and OIDC |
+| [EKS Application Deployment](https://github.com/dexter210/tech-challenge-2) | Kubernetes, Terraform, Helm, Jenkins, and Argo CD GitOps |
+| [EKS WordPress Microservices](project-02-eks-deployment/README.md) | Helm, persistent storage, Metrics Server, and horizontal pod autoscaling |
+| [Cloud Engineering Solutions](project-03-cloud-engineering-solutions/README.md) | Monitoring, Python data validation, operational workflows, and CI checks |
+
+### 🤖 AI security & secure applications
+
+| Project | What I practiced |
+| --- | --- |
+| [AI Model Supply Chain Security](https://github.com/dexter210/ai-model-supply-chain-security) | Hugging Face model intake, ModelScan, unsafe deserialization testing, SHA-256 and release gates |
+| [AWS AI Agent Security Gateway](https://github.com/dexter210/aws-ai-agent-security-gateway) | Bedrock tool-use security, DynamoDB authorization, CloudWatch investigation and SNS alerts |
+
+### 🔐 Identity, SOC & security operations
+
+| Project | What I practiced |
+| --- | --- |
+| [Microsoft Entra ID Joiner/Mover/Leaver](https://github.com/dexter210/northstar-entra-jml-lab) | OIDC SSO, group authorization, provisioning and access revocation |
+| [Microsoft Sentinel SOC Lab](https://github.com/dexter210/MS-soc-lab) | Azure telemetry ingestion, KQL detections and incident investigation |
+| [Phishing Awareness Simulation](https://github.com/dexter210/Phishing-Campaign) | Authorized GoPhish awareness simulation |
+ 
+### Repository naming convention
+
+For new repositories, I use **lowercase kebab-case** names that start with the platform or focus and describe the outcome, such as `aws-terraform-ansible-infrastructure`, `aws-eks-cicd-deployment`, `ai-model-supply-chain-security`, and `entra-id-identity-lifecycle`.
+
+I keep existing repository URLs for now so README references, shared links, and portfolio posts do not break. I can rename the older `tech-challenge-*` repositories separately after updating references.
+
+---
 
 ## AWS projects
 
