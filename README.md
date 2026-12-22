@@ -202,9 +202,6 @@ Built a ** Banking AI assistant security lab** using Amazon Bedrock, DynamoDB, a
 - [ ] Complete AWS three-tier Java application deployment
 - [ ] Add disaster-recovery architecture and recovery validation
 
-## Security note
-
-These repositories contain learning environments and sanitized evidence. Credentials, private keys, tokens, unredacted cloud identifiers, and other secrets should never be committed to source control.
 
 ---
 
